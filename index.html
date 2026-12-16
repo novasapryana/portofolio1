@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio pribadi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+     <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">✦ Nova Sapryana Nasution</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#Beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Tentang">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Proyek">Proyek</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+     <section id="Beranda" class="bagian-hero py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-start">
+                    <p class="teks-halo">HALO, SELAMAT DATANG 👋</p>
+                    <h1 class="fw-bold">Haii, saya <span>Nova Sapryana Nasution</span></h1>
+                    <p class="deskripsi-hero mb-4">Mahasiswa Teknologi Informasi USU Yang Sedang Belajar Buat Website, Aku Cinta Praktikum Proweb</p>
+                    <a href="#Proyek" class="btn btn-dark">Lihat Proyek ↓</a>
+                    <a href="#Kontak" class="btn btn-light">Hubungi Saya</a>
+                </div>
+                <div class="col-md-6 text-center">
+                    <img src="assets/profile.jpg" alt="foto profil" class="foto-profil">
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- Hobi -->
+      <section id="Tentang" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">TENTANG & HOBI SAYA</h2>
+
+            <!-- Hobi 1: Emoji Kiri, Teks Kanan -->
+            <div class="row align-items-center baris-hobi mb-4">
+                <div class="col-md-3 text-center">
+                    <div class="lingkaran-hobi bg-pink">🏐</div>
+                </div>
+                <div class="col-md-9">
+                    <div class="kotak-hobi kotak-voli">
+                        <h4>Volly</h4>
+                        <p>Saya suka bermain bola voli karena menurut saya olahraga ini seru, apalagi kalau dimainkan bersama teman-teman. Saya juga pernah mengikuti lomba voli antarkelas, dan pengalaman itu menjadi salah satu hal yang menyenangkan bagi saya. Dari bermain voli, saya belajar bagaimana bekerja sama dengan tim, saling mendukung, dan tetap semangat meskipun sedang menghadapi lawan yang kuat.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hobi 2 -->
+            <div class="row align-items-center baris-hobi mb-4">
+                <div class="col-md-9">
+                    <div class="kotak-hobi kotak-badminton">
+                        <h4>Badminton</h4>
+                        <p>Saya suka bermain Badminton karena olahraga ini menjadi salah satu kegiatan yang sering saya lakukan saat memiliki waktu luang bersama teman-teman maupun keluarga. Menurut saya, bermain bulu tangkis bisa menjadi cara yang menyenangkan untuk menghabiskan waktu bersama orang-orang terdekat, apalagi kalau dimainkan sambil bercanda dan bersenang-senang. Selain itu, olahraga ini juga membuat tubuh tetap aktif dan membantu saya melepas penat.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 text-center">
+                    <div class="lingkaran-hobi bg-kuning">🏸</div>
+                </div>
+            </div>
+
+            <!-- Hobi 3 -->
+            <div class="row align-items-center baris-hobi">
+                <div class="col-md-3 text-center">
+                    <div class="lingkaran-hobi bg-biru">🏊‍♀️</div>
+                </div>
+                <div class="col-md-9">
+                    <div class="kotak-hobi kotak-renang">
+                        <h4>Berenang</h4>
+                        <p>Berenang merupakan hobi yang baru saya sukai belakangan ini. Saya mulai menyukai berenang karena merasa lebih rileks dan nyaman saat berada di dalam air. Menurut saya, berenang bisa menjadi cara untuk menyegarkan pikiran dan melepas rasa lelah setelah menjalani aktivitas sehari-hari. Saya juga semakin menikmati hobi ini karena sering berenang bersama sepupu dan keluarga.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+      <!-- Proyek -->
+       <section id="Proyek" class="py-5 bagian-proyek">
+        <div class="container">
+            <h2 class="text-center mb-4">PROYEK & KARYA SAYA</h2>
+
+            <!-- Proyek 1 -->
+            <div class="baris-proyek">
+                <div class="row align-items-center">
+                    <div class="col-md-4"><img src="assets/project1.png" class="gambar-proyek" alt="proyek 1 form validasi"></div>
+                    <div class="col-md-8">
+                        <h5>Proyek 1 - Form Validasi</h5>
+                        <p>Tugas proweb membuat sebuah web form validasi. Ada input Nama, Email, Usia, dan tombol Submit.</p>
+                        <button class="btn btn-sm btn-outline-dark" onclick="tampilDetail1()">Detail</button>
+                        <p id="detail1" style="display:none; margin-top:10px; background-color:#fff3cd; padding:10px; border-radius:8px;">
+                            <b>Detail Proyek 1:</b> Web ini isinya form validasi. Ada kolom Nama, Email, dan Usia. Kalau kolomnya masih kosong atau Email-nya salah, nanti muncul peringatan. Kalau udah bener semua, baru bisa di Submit. Dibuat pakai HTML, CSS, Bootstrap, dan JavaScript buat ngeceknya.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyek 2 -->
+            <div class="baris-proyek">
+                <div class="row align-items-center">
+                    <div class="col-md-4"><img src="assets/project2.png" class="gambar-proyek" alt="proyek 2"></div>
+                    <div class="col-md-8">
+                        <h5>Proyek 2 - Web Portofolio Sederhana</h5>
+                        <p>Tugas proweb membuat web mengenai portofolio sederhana.</p>
+                        <button class="btn btn-sm btn-outline-dark" onclick="tampilDetail2()">Detail</button>
+                        <p id="detail2" style="display:none; margin-top:10px; background-color:#d6f0ff; padding:10px; border-radius:8px;">
+                            <b>Detail Proyek 2:</b> Web ini tentang diri saya sendiri. Ada bagian perkenalan, hobi, dan kontak. Dibuat pakai HTML, CSS, dan Bootstrap biar rapi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Proyek 3 -->
+            <div class="baris-proyek">
+                <div class="row align-items-center">
+                    <div class="col-md-4"><img src="assets/project3.png" class="gambar-proyek" alt="proyek 3"></div>
+                    <div class="col-md-8">
+                        <h5>Proyek 3 - Web Form Pemesanan</h5>
+                        <p>Tugas praktikum proweb membuat sebuah web form pemesanan.</p>
+                        <button class="btn btn-sm btn-outline-dark" onclick="tampilDetail3()">Detail</button>
+                        <p id="detail3" style="display:none; margin-top:10px; background-color:#d9ffe3; padding:10px; border-radius:8px;">
+                            <b>Detail Proyek 3:</b> Web ini ada form-nya. Ada kolom nama, pilihan menu, dan tombol kirim. Kalau diisi, datanya bakal masuk ke dalam form.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+       <!-- Kontak -->
+        <section id="Kontak" class="py-5">
+            <div class="container text-center">
+                <div class="kotak-kontak">
+                    <h2 class="mb-3">Hubungi Saya</h2>
+                    <p>hubungi saya lewat WhatsApp.</p>
+                    <div id="liveAlertPlaceholder"></div>
+                    <button type="button" class="btn btn-dark" onclick="tampilWA()">Klik Untuk Lihat Nomor WA</button>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center py-3 footer-baru">
+            <p class="mb-0">© 2026 Nova Sapryana Nasution - Praktikum Proweb</p>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+            function tampilWA() {
+                document.getElementById('liveAlertPlaceholder').innerHTML = '<div class="alert alert-success">Nomor WA saya: 083172284502</div>';
+            }
+            function tampilDetail1() { document.getElementById('detail1').style.display = 'block'; }
+            function tampilDetail2() { document.getElementById('detail2').style.display = 'block'; }
+            function tampilDetail3() { document.getElementById('detail3').style.display = 'block'; }
+        </script>
+
+</body>
+</html>
